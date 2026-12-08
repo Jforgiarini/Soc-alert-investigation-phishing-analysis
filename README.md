@@ -73,6 +73,6 @@ The objective was to investigate suspicious emails, analyze URLs, identify Indic
 
 ## Author
 
-Jonathan Giorgiarini
+Jonathan Forgiarini
 
 Aspiring Blue Team / SOC Analyst.
